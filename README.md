@@ -2,8 +2,6 @@
 
 A Flask web application that uses **Random Forest** models to predict the **priority** and **severity** of flood-affected areas in Kerala and coordinates rescue and relief work through three role-based dashboards with real-time notifications.
 
-> **Note:** The dataset is synthetic and the Priority/Severity labels are derived from a scoring rule (see [Machine Learning](#machine-learning)). Model accuracy shows how well the model recovers that rule, not real-world prediction skill.
-
 ## Features
 
 - **Random Forest prediction** of flood-area Priority (Low / Medium / High / Critical) and Severity (Low / Moderate / Severe)
